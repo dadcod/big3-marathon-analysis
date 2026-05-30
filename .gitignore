@@ -1,0 +1,11 @@
+# Cached source CSVs (re-downloaded by the scripts on demand; large)
+data/
+
+# Python
+__pycache__/
+*.pyc
+
+# Local artifacts
+v2_data.json
+v3_data.json
+.DS_Store

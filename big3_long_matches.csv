@@ -1,0 +1,291 @@
+date,year,tourney,level_label,surface,round_label,best_of,n_sets,went_distance,minutes,duration,winner,loser,score,is_ret,big3
+20000529,2000,Roland Garros,Grand Slam,Clay,Round of 32,5,5,True,265,4:25,Roger Federer,Michel Kratochvil,7-6(5) 6-4 2-6 6-7(4) 8-6,False,False
+20010528,2001,Roland Garros,Grand Slam,Clay,Round of 64,5,5,True,197,3:17,Roger Federer,Sargis Sargsian,4-6 3-6 6-2 6-4 9-7,False,False
+20010625,2001,Wimbledon,Grand Slam,Grass,Round of 16,5,5,True,221,3:41,Roger Federer,Pete Sampras,7-6(7) 5-7 6-4 6-7(2) 7-5,False,False
+20010625,2001,Wimbledon,Grand Slam,Grass,Quarterfinal,5,4,False,193,3:13,Tim Henman,Roger Federer,7-5 7-6(6) 2-6 7-6(6),False,False
+20020114,2002,Australian Open,Grand Slam,Hard,Round of 16,5,5,True,215,3:35,Tommy Haas,Roger Federer,7-6(3) 4-6 3-6 6-4 8-6,False,False
+20030317,2003,Miami Masters,Masters 1000,Hard,Quarterfinal,3,3,True,192,3:12,Albert Costa,Roger Federer,7-6(4) 4-6 7-6(7),False,False
+20030623,2003,Wimbledon,Grand Slam,Grass,Round of 128,5,4,False,184,3:04,Rafael Nadal,Mario Ancic,6-3 6-4 4-6 6-4,False,False
+20050117,2005,Australian Open,Grand Slam,Hard,Round of 64,5,5,True,217,3:37,Rafael Nadal,Mikhail Youzhny,6-1 4-6 4-6 7-5 6-3,False,False
+20050117,2005,Australian Open,Grand Slam,Hard,Round of 16,5,5,True,233,3:53,Lleyton Hewitt,Rafael Nadal,7-5 3-6 1-6 7-6(3) 6-2,False,False
+20050117,2005,Australian Open,Grand Slam,Hard,Semifinal,5,5,True,268,4:28,Marat Safin,Roger Federer,5-7 6-4 5-7 7-6(6) 9-7,False,False
+20050321,2005,Miami Masters,Masters 1000,Hard,Final,5,5,True,223,3:43,Roger Federer,Rafael Nadal,2-6 6-7(4) 7-6(5) 6-3 6-1,False,True
+20050411,2005,Monte Carlo Masters,Masters 1000,Clay,Final,5,4,False,189,3:09,Rafael Nadal,Guillermo Coria,6-3 6-1 0-6 7-5,False,False
+20050502,2005,Rome Masters,Masters 1000,Clay,Final,5,5,True,314,5:14,Rafael Nadal,Guillermo Coria,6-4 3-6 6-3 4-6 7-6(6),False,False
+20050523,2005,Roland Garros,Grand Slam,Clay,Round of 16,5,4,False,191,3:11,Rafael Nadal,Sebastien Grosjean,6-4 3-6 6-0 6-3,False,False
+20050523,2005,Roland Garros,Grand Slam,Clay,Final,5,4,False,204,3:24,Rafael Nadal,Mariano Puerta,6-7(6) 6-3 6-1 7-5,False,False
+20050620,2005,Wimbledon,Grand Slam,Grass,Round of 64,5,5,True,248,4:08,Novak Djokovic,Guillermo Garcia Lopez,3-6 3-6 7-6(5) 7-6(3) 6-4,False,False
+20050829,2005,US Open,Grand Slam,Hard,Round of 128,5,5,True,237,3:57,Novak Djokovic,Gael Monfils,7-5 4-6 7-6(5) 0-6 7-5,False,False
+20050829,2005,US Open,Grand Slam,Hard,Round of 64,5,4,False,207,3:27,Novak Djokovic,Mario Ancic,6-3 5-7 7-6(4) 6-3,False,False
+20050829,2005,US Open,Grand Slam,Hard,Round of 32,5,5,True,184,3:04,Fernando Verdasco,Novak Djokovic,6-1 4-6 6-7(2) 6-4 6-4,False,False
+20051017,2005,Madrid Masters,Masters 1000,Hard,Final,5,5,True,233,3:53,Rafael Nadal,Ivan Ljubicic,3-6 2-6 6-3 6-4 7-6(3),False,False
+20051114,2005,Masters Cup,Tour Finals,Carpet,Final,5,5,True,273,4:33,David Nalbandian,Roger Federer,6-7(4) 6-7(11) 6-2 6-1 7-6(3),False,False
+20060116,2006,Australian Open,Grand Slam,Hard,Quarterfinal,5,4,False,193,3:13,Roger Federer,Nikolay Davydenko,6-4 3-6 7-6(7) 7-6(5),False,False
+20060417,2006,Monte Carlo Masters,Masters 1000,Clay,Final,5,4,False,230,3:50,Rafael Nadal,Roger Federer,6-2 6-7(2) 6-3 7-6(5),False,True
+20060508,2006,Rome Masters,Masters 1000,Clay,Final,5,5,True,305,5:05,Rafael Nadal,Roger Federer,6-7(0) 7-6(5) 6-4 2-6 7-6(5),False,True
+20060529,2006,Roland Garros,Grand Slam,Clay,Round of 64,5,5,True,183,3:03,Novak Djokovic,Fernando Gonzalez,6-4 6-1 3-6 4-6 6-1,False,False
+20060529,2006,Roland Garros,Grand Slam,Clay,Round of 32,5,4,False,293,4:53,Rafael Nadal,Paul Henri Mathieu,5-7 6-4 6-4 6-4,False,False
+20060529,2006,Roland Garros,Grand Slam,Clay,Round of 16,5,4,False,197,3:17,Rafael Nadal,Lleyton Hewitt,6-2 5-7 6-4 6-2,False,False
+20060529,2006,Roland Garros,Grand Slam,Clay,Final,5,4,False,182,3:02,Rafael Nadal,Roger Federer,1-6 6-1 6-4 7-6(4),False,True
+20060612,2006,Queen's Club,ATP 250/500,Grass,Round of 16,3,3,True,181,3:01,Rafael Nadal,Fernando Verdasco,2-6 7-6(3) 7-6(3),False,False
+20060619,2006,s Hertogenbosch,ATP 250/500,Grass,Round of 32,3,3,True,182,3:02,Novak Djokovic,Alexander Waske,6-7(9) 7-6(4) 7-6(4),False,False
+20060626,2006,Wimbledon,Grand Slam,Grass,Round of 64,5,5,True,226,3:46,Rafael Nadal,Robert Kendrick,6-7(4) 3-6 7-6(2) 7-5 6-4,False,False
+20060626,2006,Wimbledon,Grand Slam,Grass,Round of 16,5,5,True,204,3:24,Mario Ancic,Novak Djokovic,6-4 4-6 4-6 7-5 6-3,False,False
+20060828,2006,US Open,Grand Slam,Hard,Round of 64,5,4,False,191,3:11,Novak Djokovic,Mardy Fish,7-6(5) 6-4 3-6 7-6(3),False,False
+20060828,2006,US Open,Grand Slam,Hard,Quarterfinal,5,4,False,195,3:15,Mikhail Youzhny,Rafael Nadal,6-3 5-7 7-6(5) 6-1,False,False
+20070115,2007,Australian Open,Grand Slam,Hard,Round of 64,5,4,False,210,3:30,Rafael Nadal,Philipp Kohlschreiber,7-5 6-3 4-6 6-2,False,False
+20070115,2007,Australian Open,Grand Slam,Hard,Round of 16,5,5,True,231,3:51,Rafael Nadal,Andy Murray,6-7(3) 6-4 4-6 6-3 6-1,False,False
+20070507,2007,Rome Masters,Masters 1000,Clay,Semifinal,3,3,True,219,3:39,Rafael Nadal,Nikolay Davydenko,7-6(3) 6-7(8) 6-4,False,False
+20070528,2007,Roland Garros,Grand Slam,Clay,Round of 32,5,5,True,244,4:04,Novak Djokovic,Olivier Patience,7-6(2) 2-6 3-6 7-6(4) 6-3,False,False
+20070528,2007,Roland Garros,Grand Slam,Clay,Semifinal,5,3,False,181,3:01,Roger Federer,Nikolay Davydenko,7-5 7-6(5) 7-6(7),False,False
+20070528,2007,Roland Garros,Grand Slam,Clay,Final,5,4,False,190,3:10,Rafael Nadal,Roger Federer,6-3 4-6 6-3 6-4,False,True
+20070625,2007,Wimbledon,Grand Slam,Grass,Round of 32,5,4,False,219,3:39,Novak Djokovic,Nicolas Kiefer,7-6(4) 6-7(6) 6-2 7-6(5),False,False
+20070625,2007,Wimbledon,Grand Slam,Grass,Round of 32,5,5,True,241,4:01,Rafael Nadal,Robin Soderling,6-4 6-4 6-7(7) 4-6 7-5,False,False
+20070625,2007,Wimbledon,Grand Slam,Grass,Round of 16,5,4,False,252,4:12,Novak Djokovic,Lleyton Hewitt,7-6(8) 7-6(2) 4-6 7-6(5),False,False
+20070625,2007,Wimbledon,Grand Slam,Grass,Round of 16,5,5,True,185,3:05,Rafael Nadal,Mikhail Youzhny,4-6 3-6 6-1 6-2 6-2,False,False
+20070625,2007,Wimbledon,Grand Slam,Grass,Quarterfinal,5,5,True,300,5:00,Novak Djokovic,Marcos Baghdatis,7-6(4) 7-6(9) 6-7(3) 4-6 7-5,False,False
+20070625,2007,Wimbledon,Grand Slam,Grass,Final,5,5,True,225,3:45,Roger Federer,Rafael Nadal,7-6(7) 4-6 7-6(3) 2-6 6-2,False,True
+20070827,2007,US Open,Grand Slam,Hard,Round of 64,5,5,True,281,4:41,Novak Djokovic,Radek Stepanek,6-7(4) 7-6(5) 5-7 7-5 7-6(2),False,False
+20070827,2007,US Open,Grand Slam,Hard,Round of 16,5,4,False,231,3:51,Novak Djokovic,Juan Monaco,7-5 7-6(2) 6-7(6) 6-1,False,False
+20070827,2007,US Open,Grand Slam,Hard,Round of 16,5,4,False,206,3:26,David Ferrer,Rafael Nadal,6-7(3) 6-4 7-6(4) 6-2,False,False
+20071231,2007,Chennai,ATP 250/500,Hard,Semifinal,3,3,True,235,3:55,Rafael Nadal,Carlos Moya,6-7(3) 7-6(8) 7-6(1),False,False
+20080114,2008,Australian Open,Grand Slam,Hard,Round of 32,5,5,True,265,4:25,Roger Federer,Janko Tipsarevic,6-7(5) 7-6(1) 5-7 6-1 10-8,False,False
+20080114,2008,Australian Open,Grand Slam,Hard,Final,5,4,False,185,3:05,Novak Djokovic,Jo-Wilfried Tsonga,4-6 6-4 6-3 7-6(2),False,False
+20080313,2008,Indian Wells Masters,Masters 1000,Hard,Round of 16,3,3,True,183,3:03,Rafael Nadal,Jo-Wilfried Tsonga,6-7(4) 7-6(3) 7-5,False,False
+20080511,2008,Hamburg Masters,Masters 1000,Clay,Semifinal,3,3,True,183,3:03,Rafael Nadal,Novak Djokovic,7-5 2-6 6-2,False,True
+20080525,2008,Roland Garros,Grand Slam,Clay,Quarterfinal,5,3,False,187,3:07,Novak Djokovic,Ernests Gulbis,7-5 7-6(3) 7-5,False,False
+20080525,2008,Roland Garros,Grand Slam,Clay,Semifinal,5,4,False,185,3:05,Roger Federer,Gael Monfils,6-2 5-7 6-3 7-5,False,False
+20080623,2008,Wimbledon,Grand Slam,Grass,Final,5,5,True,288,4:48,Rafael Nadal,Roger Federer,6-4 6-4 6-7(5) 6-7(8) 9-7,False,True
+20080825,2008,US Open,Grand Slam,Hard,Round of 32,5,4,False,232,3:52,Novak Djokovic,Marin Cilic,6-7(7) 7-5 6-4 7-6(0),False,False
+20080825,2008,US Open,Grand Slam,Hard,Round of 16,5,4,False,192,3:12,Rafael Nadal,Sam Querrey,6-2 5-7 7-6(2) 6-3,False,False
+20080825,2008,US Open,Grand Slam,Hard,Round of 16,5,5,True,223,3:43,Novak Djokovic,Tommy Robredo,4-6 6-2 6-3 5-7 6-3,False,False
+20080825,2008,US Open,Grand Slam,Hard,Round of 16,5,5,True,211,3:31,Roger Federer,Igor Andreev,6-7(5) 7-6(5) 6-3 3-6 6-3,False,False
+20080825,2008,US Open,Grand Slam,Hard,Semifinal,5,4,False,211,3:31,Andy Murray,Rafael Nadal,6-2 7-6(5) 4-6 6-4,False,False
+20081012,2008,Madrid Masters,Masters 1000,Hard,Semifinal,3,3,True,203,3:23,Gilles Simon,Rafael Nadal,3-6 7-5 7-6(6),False,False
+20081109,2008,Masters Cup,Tour Finals,Hard,Round Robin,3,3,True,181,3:01,Andy Murray,Roger Federer,4-6 7-6(3) 7-5,False,False
+20090119,2009,Australian Open,Grand Slam,Hard,Round of 128,5,3,False,280,4:40,Roger Federer,Andreas Seppi,6-1 7-6(4) 7-5,False,False
+20090119,2009,Australian Open,Grand Slam,Hard,Round of 32,5,4,False,183,3:03,Novak Djokovic,Amer Delic,6-2 4-6 6-3 7-6(4),False,False
+20090119,2009,Australian Open,Grand Slam,Hard,Round of 16,5,4,False,193,3:13,Novak Djokovic,Marcos Baghdatis,6-1 7-6(1) 6-7(5) 6-2,False,False
+20090119,2009,Australian Open,Grand Slam,Hard,Round of 16,5,5,True,205,3:25,Roger Federer,Tomas Berdych,4-6 6-7(4) 6-4 6-4 6-2,False,False
+20090119,2009,Australian Open,Grand Slam,Hard,Semifinal,5,5,True,310,5:10,Rafael Nadal,Fernando Verdasco,6-7(4) 6-4 7-6(2) 6-7(1) 6-4,False,False
+20090119,2009,Australian Open,Grand Slam,Hard,Final,5,5,True,259,4:19,Rafael Nadal,Roger Federer,7-5 3-6 7-6(3) 3-6 6-2,False,True
+20090510,2009,Madrid Masters,Masters 1000,Clay,Semifinal,3,3,True,243,4:03,Rafael Nadal,Novak Djokovic,3-6 7-6(5) 7-6(9),False,True
+20090525,2009,Roland Garros,Grand Slam,Clay,Round of 64,5,4,False,205,3:25,Roger Federer,Jose Acasuso,7-6(8) 5-7 7-6(2) 6-2,False,False
+20090525,2009,Roland Garros,Grand Slam,Clay,Round of 16,5,4,False,210,3:30,Robin Soderling,Rafael Nadal,6-2 6-7(2) 6-4 7-6(2),False,False
+20090525,2009,Roland Garros,Grand Slam,Clay,Round of 16,5,5,True,187,3:07,Roger Federer,Tommy Haas,6-7(4) 5-7 6-4 6-0 6-2,False,False
+20090525,2009,Roland Garros,Grand Slam,Clay,Semifinal,5,5,True,209,3:29,Roger Federer,Juan Martin del Potro,3-6 7-6(2) 2-6 6-1 6-4,False,False
+20090622,2009,Wimbledon,Grand Slam,Grass,Round of 128,5,4,False,209,3:29,Novak Djokovic,Julien Benneteau,6-7(8) 7-6(1) 6-2 6-4,False,False
+20090622,2009,Wimbledon,Grand Slam,Grass,Final,5,5,True,256,4:16,Roger Federer,Andy Roddick,5-7 7-6(6) 7-6(5) 3-6 16-14,False,False
+20090831,2009,US Open,Grand Slam,Hard,Round of 32,5,4,False,208,3:28,Novak Djokovic,Jesse Witten,6-7(2) 6-3 7-6(2) 6-4,False,False
+20090831,2009,US Open,Grand Slam,Hard,Quarterfinal,5,4,False,185,3:05,Novak Djokovic,Fernando Verdasco,7-6(2) 1-6 7-5 6-2,False,False
+20090831,2009,US Open,Grand Slam,Hard,Final,5,5,True,246,4:06,Juan Martin del Potro,Roger Federer,3-6 7-6(5) 4-6 7-6(4) 6-2,False,False
+20091011,2009,Shanghai Masters,Masters 1000,Hard,Semifinal,3,3,True,183,3:03,Nikolay Davydenko,Novak Djokovic,4-6 6-4 7-6(1),False,False
+20091108,2009,Paris Masters,Masters 1000,Hard,Round of 32,3,3,True,194,3:14,Rafael Nadal,Nicolas Almagro,3-6 7-6(2) 7-5,False,False
+20100118,2010,Australian Open,Grand Slam,Hard,Round of 32,5,4,False,210,3:30,Rafael Nadal,Philipp Kohlschreiber,6-4 6-2 2-6 7-5,False,False
+20100118,2010,Australian Open,Grand Slam,Hard,Quarterfinal,5,5,True,232,3:52,Jo-Wilfried Tsonga,Novak Djokovic,7-6(8) 6-7(5) 1-6 6-3 6-1,False,False
+20100222,2010,Dubai,ATP 250/500,Hard,Final,3,3,True,202,3:22,Novak Djokovic,Mikhail Youzhny,7-5 5-7 6-3,False,False
+20100425,2010,Rome Masters,Masters 1000,Clay,Quarterfinal,3,3,True,198,3:18,Fernando Verdasco,Novak Djokovic,7-6(4) 3-6 6-4,False,False
+20100524,2010,Roland Garros,Grand Slam,Clay,Quarterfinal,5,5,True,255,4:15,Jurgen Melzer,Novak Djokovic,3-6 2-6 6-2 7-6(3) 6-4,False,False
+20100621,2010,Wimbledon,Grand Slam,Grass,Round of 128,5,5,True,198,3:18,Roger Federer,Alejandro Falla,5-7 4-6 6-4 7-6(1) 6-0,False,False
+20100621,2010,Wimbledon,Grand Slam,Grass,Round of 128,5,5,True,231,3:51,Novak Djokovic,Olivier Rochus,4-6 6-2 3-6 6-4 6-2,False,False
+20100621,2010,Wimbledon,Grand Slam,Grass,Round of 32,5,5,True,225,3:45,Rafael Nadal,Philipp Petzschner,6-4 4-6 6-7(5) 6-2 6-3,False,False
+20100830,2010,US Open,Grand Slam,Hard,Round of 128,5,5,True,220,3:40,Novak Djokovic,Viktor Troicki,6-3 3-6 2-6 7-5 6-3,False,False
+20100830,2010,US Open,Grand Slam,Hard,Semifinal,5,5,True,224,3:44,Novak Djokovic,Roger Federer,5-7 6-1 5-7 6-2 7-5,False,True
+20100830,2010,US Open,Grand Slam,Hard,Final,5,4,False,223,3:43,Rafael Nadal,Novak Djokovic,6-4 5-7 6-4 6-2,False,True
+20101121,2010,Tour Finals,Tour Finals,Hard,Semifinal,3,3,True,192,3:12,Rafael Nadal,Andy Murray,7-6(5) 3-6 7-6(6),False,False
+20110117,2011,Australian Open,Grand Slam,Hard,Round of 64,5,4,False,201,3:21,Novak Djokovic,Ivan Dodig,7-5 6-7(8) 6-0 6-2,False,False
+20110117,2011,Australian Open,Grand Slam,Hard,Round of 64,5,5,True,193,3:13,Roger Federer,Gilles Simon,6-2 6-3 4-6 4-6 6-3,False,False
+20110323,2011,Miami Masters,Masters 1000,Hard,Final,3,3,True,202,3:22,Novak Djokovic,Rafael Nadal,4-6 6-3 7-6(4),False,True
+20110508,2011,Rome Masters,Masters 1000,Clay,Semifinal,3,3,True,182,3:02,Novak Djokovic,Andy Murray,6-1 3-6 7-6(2),False,False
+20110522,2011,Roland Garros,Grand Slam,Clay,Round of 128,5,5,True,241,4:01,Rafael Nadal,John Isner,6-4 6-7(2) 6-7(2) 6-2 6-4,False,False
+20110522,2011,Roland Garros,Grand Slam,Clay,Round of 64,5,3,False,198,3:18,Rafael Nadal,Pablo Andujar,7-5 6-3 7-6(4),False,False
+20110522,2011,Roland Garros,Grand Slam,Clay,Semifinal,5,3,False,197,3:17,Rafael Nadal,Andy Murray,6-4 7-5 6-4,False,False
+20110522,2011,Roland Garros,Grand Slam,Clay,Semifinal,5,4,False,219,3:39,Roger Federer,Novak Djokovic,7-6(5) 6-3 3-6 7-6(5),False,True
+20110522,2011,Roland Garros,Grand Slam,Clay,Final,5,4,False,220,3:40,Rafael Nadal,Roger Federer,7-5 7-6(3) 5-7 6-1,False,True
+20110620,2011,Wimbledon,Grand Slam,Grass,Round of 32,5,4,False,195,3:15,Novak Djokovic,Marcos Baghdatis,6-4 4-6 6-3 6-4,False,False
+20110620,2011,Wimbledon,Grand Slam,Grass,Round of 16,5,4,False,232,3:52,Rafael Nadal,Juan Martin del Potro,7-6(6) 3-6 7-6(4) 6-4,False,False
+20110620,2011,Wimbledon,Grand Slam,Grass,Round of 16,5,4,False,182,3:02,Roger Federer,Mikhail Youzhny,6-7(5) 6-3 6-3 6-3,False,False
+20110620,2011,Wimbledon,Grand Slam,Grass,Quarterfinal,5,5,True,188,3:08,Jo-Wilfried Tsonga,Roger Federer,3-6 6-7(3) 6-4 6-4 6-4,False,False
+20110620,2011,Wimbledon,Grand Slam,Grass,Semifinal,5,4,False,187,3:07,Novak Djokovic,Jo-Wilfried Tsonga,7-6(4) 6-2 6-7(9) 6-3,False,False
+20110808,2011,Canada Masters,Masters 1000,Hard,Round of 32,3,3,True,189,3:09,Ivan Dodig,Rafael Nadal,1-6 7-6(5) 7-6(5),False,False
+20110814,2011,Cincinnati Masters,Masters 1000,Hard,Round of 16,3,3,True,218,3:38,Rafael Nadal,Fernando Verdasco,7-6(5) 6-7(4) 7-6(9),False,False
+20110829,2011,US Open,Grand Slam,Hard,Quarterfinal,5,4,False,207,3:27,Novak Djokovic,Janko Tipsarevic,7-6(2) 6-7(3) 6-0 3-0 RET,True,False
+20110829,2011,US Open,Grand Slam,Hard,Semifinal,5,5,True,231,3:51,Novak Djokovic,Roger Federer,6-7(7) 4-6 6-3 6-2 7-5,False,True
+20110829,2011,US Open,Grand Slam,Hard,Semifinal,5,4,False,204,3:24,Rafael Nadal,Andy Murray,6-4 6-2 3-6 6-2,False,False
+20110829,2011,US Open,Grand Slam,Hard,Final,5,4,False,250,4:10,Novak Djokovic,Rafael Nadal,6-2 6-4 6-7(3) 6-1,False,True
+20120116,2012,Australian Open,Grand Slam,Hard,Quarterfinal,5,4,False,256,4:16,Rafael Nadal,Tomas Berdych,6-7(5) 7-6(6) 6-4 6-3,False,False
+20120116,2012,Australian Open,Grand Slam,Hard,Semifinal,5,5,True,290,4:50,Novak Djokovic,Andy Murray,6-3 3-6 6-7(4) 6-1 7-5,False,False
+20120116,2012,Australian Open,Grand Slam,Hard,Semifinal,5,4,False,222,3:42,Rafael Nadal,Roger Federer,6-7(5) 6-2 7-6(5) 6-4,False,True
+20120116,2012,Australian Open,Grand Slam,Hard,Final,5,5,True,353,5:53,Novak Djokovic,Rafael Nadal,5-7 6-4 6-2 6-7(5) 7-5,False,True
+20120506,2012,Madrid Masters,Masters 1000,Clay,Round of 16,3,3,True,190,3:10,Fernando Verdasco,Rafael Nadal,6-3 3-6 7-5,False,False
+20120527,2012,Roland Garros,Grand Slam,Clay,Round of 16,5,5,True,258,4:18,Novak Djokovic,Andreas Seppi,4-6 6-7(5) 6-3 7-5 6-3,False,False
+20120527,2012,Roland Garros,Grand Slam,Clay,Quarterfinal,5,5,True,249,4:09,Novak Djokovic,Jo-Wilfried Tsonga,6-1 5-7 5-7 7-6(6) 6-1,False,False
+20120527,2012,Roland Garros,Grand Slam,Clay,Quarterfinal,5,5,True,194,3:14,Roger Federer,Juan Martin del Potro,3-6 6-7(4) 6-2 6-0 6-3,False,False
+20120527,2012,Roland Garros,Grand Slam,Clay,Final,5,4,False,229,3:49,Rafael Nadal,Novak Djokovic,6-4 6-3 2-6 7-5,False,True
+20120625,2012,Wimbledon,Grand Slam,Grass,Round of 64,5,5,True,198,3:18,Lukas Rosol,Rafael Nadal,6-7(9) 6-4 6-4 2-6 6-4,False,False
+20120625,2012,Wimbledon,Grand Slam,Grass,Round of 32,5,5,True,214,3:34,Roger Federer,Julien Benneteau,4-6 6-7(3) 6-2 7-6(6) 6-1,False,False
+20120625,2012,Wimbledon,Grand Slam,Grass,Final,5,4,False,204,3:24,Roger Federer,Andy Murray,4-6 7-5 6-3 6-4,False,False
+20120725,2012,London Olympics,ATP 250/500,Grass,Semifinal,3,3,True,266,4:26,Roger Federer,Juan Martin del Potro,3-6 7-6(5) 19-17,False,False
+20120827,2012,US Open,Grand Slam,Hard,Quarterfinal,5,3,False,186,3:06,Novak Djokovic,Juan Martin del Potro,6-2 7-6(3) 6-4,False,False
+20120827,2012,US Open,Grand Slam,Hard,Final,5,5,True,294,4:54,Andy Murray,Novak Djokovic,7-6(10) 7-5 2-6 3-6 6-2,False,False
+20121007,2012,Shanghai Masters,Masters 1000,Hard,Final,3,3,True,201,3:21,Novak Djokovic,Andy Murray,5-7 7-6(11) 6-3,False,False
+20130114,2013,Australian Open,Grand Slam,Hard,Round of 16,5,5,True,302,5:02,Novak Djokovic,Stan Wawrinka,1-6 7-5 6-4 6-7(5) 12-10,False,False
+20130114,2013,Australian Open,Grand Slam,Hard,Quarterfinal,5,5,True,214,3:34,Roger Federer,Jo-Wilfried Tsonga,7-6(4) 4-6 7-6(4) 3-6 6-3,False,False
+20130114,2013,Australian Open,Grand Slam,Hard,Semifinal,5,5,True,240,4:00,Andy Murray,Roger Federer,6-4 6-7(5) 6-3 6-7(2) 6-2,False,False
+20130114,2013,Australian Open,Grand Slam,Hard,Final,5,4,False,220,3:40,Novak Djokovic,Andy Murray,6-7(2) 7-6(3) 6-3 6-2,False,False
+20130505,2013,Madrid Masters,Masters 1000,Clay,Round of 32,3,3,True,186,3:06,Grigor Dimitrov,Novak Djokovic,7-6(6) 6-7(8) 6-3,False,False
+20130527,2013,Roland Garros,Grand Slam,Clay,Semifinal,5,5,True,277,4:37,Rafael Nadal,Novak Djokovic,6-4 3-6 6-1 6-7(3) 9-7,False,True
+20130624,2013,Wimbledon,Grand Slam,Grass,Semifinal,5,5,True,283,4:43,Novak Djokovic,Juan Martin del Potro,7-5 4-6 7-6(2) 6-7(6) 6-3,False,False
+20130624,2013,Wimbledon,Grand Slam,Grass,Final,5,3,False,189,3:09,Andy Murray,Novak Djokovic,6-4 7-5 6-4,False,False
+20130826,2013,US Open,Grand Slam,Hard,Round of 16,5,4,False,192,3:12,Rafael Nadal,Philipp Kohlschreiber,6-7(4) 6-4 6-3 6-1,False,False
+20130826,2013,US Open,Grand Slam,Hard,Semifinal,5,5,True,249,4:09,Novak Djokovic,Stan Wawrinka,2-6 7-6(4) 3-6 6-3 6-4,False,False
+20130826,2013,US Open,Grand Slam,Hard,Final,5,4,False,201,3:21,Rafael Nadal,Novak Djokovic,6-2 3-6 6-4 6-1,False,True
+20140113,2014,Australian Open,Grand Slam,Hard,Round of 16,5,3,False,197,3:17,Rafael Nadal,Kei Nishikori,7-6(3) 7-5 7-6(3),False,False
+20140113,2014,Australian Open,Grand Slam,Hard,Quarterfinal,5,4,False,217,3:37,Rafael Nadal,Grigor Dimitrov,3-6 7-6(3) 7-6(7) 6-2,False,False
+20140113,2014,Australian Open,Grand Slam,Hard,Quarterfinal,5,4,False,200,3:20,Roger Federer,Andy Murray,6-3 6-4 6-7(6) 6-3,False,False
+20140113,2014,Australian Open,Grand Slam,Hard,Quarterfinal,5,5,True,240,4:00,Stan Wawrinka,Novak Djokovic,2-6 6-4 6-2 3-6 9-7,False,False
+20140511,2014,Rome Masters,Masters 1000,Clay,Round of 32,3,3,True,199,3:19,Rafael Nadal,Gilles Simon,7-6(1) 6-7(4) 6-2,False,False
+20140511,2014,Rome Masters,Masters 1000,Clay,Semifinal,3,3,True,181,3:01,Novak Djokovic,Milos Raonic,6-7(5) 7-6(4) 6-3,False,False
+20140526,2014,Roland Garros,Grand Slam,Clay,Round of 32,5,4,False,187,3:07,Roger Federer,Dmitry Tursunov,7-5 6-7(7) 6-2 6-4,False,False
+20140526,2014,Roland Garros,Grand Slam,Clay,Round of 32,5,4,False,191,3:11,Novak Djokovic,Marin Cilic,6-3 6-2 6-7(2) 6-4,False,False
+20140526,2014,Roland Garros,Grand Slam,Clay,Round of 16,5,5,True,222,3:42,Ernests Gulbis,Roger Federer,6-7(5) 7-6(3) 6-2 4-6 6-3,False,False
+20140526,2014,Roland Garros,Grand Slam,Clay,Final,5,4,False,211,3:31,Rafael Nadal,Novak Djokovic,3-6 7-5 6-2 6-4,False,True
+20140623,2014,Wimbledon,Grand Slam,Grass,Round of 64,5,4,False,197,3:17,Novak Djokovic,Radek Stepanek,6-4 6-3 6-7(5) 7-6(5),False,False
+20140623,2014,Wimbledon,Grand Slam,Grass,Quarterfinal,5,5,True,198,3:18,Novak Djokovic,Marin Cilic,6-1 3-6 6-7(4) 6-2 6-2,False,False
+20140623,2014,Wimbledon,Grand Slam,Grass,Semifinal,5,4,False,182,3:02,Novak Djokovic,Grigor Dimitrov,6-4 3-6 7-6(2) 7-6(7),False,False
+20140623,2014,Wimbledon,Grand Slam,Grass,Final,5,5,True,236,3:56,Novak Djokovic,Roger Federer,6-7(7) 6-4 7-6(4) 5-7 6-4,False,True
+20140825,2014,US Open,Grand Slam,Hard,Quarterfinal,5,4,False,212,3:32,Novak Djokovic,Andy Murray,7-6(1) 6-7(1) 6-2 6-4,False,False
+20140825,2014,US Open,Grand Slam,Hard,Quarterfinal,5,5,True,200,3:20,Roger Federer,Gael Monfils,4-6 3-6 6-4 7-5 6-2,False,False
+20150119,2015,Australian Open,Grand Slam,Hard,Round of 64,5,5,True,252,4:12,Rafael Nadal,Tim Smyczek,6-2 3-6 6-7(2) 6-3 7-5,False,False
+20150119,2015,Australian Open,Grand Slam,Hard,Semifinal,5,5,True,210,3:30,Novak Djokovic,Stan Wawrinka,7-6(1) 3-6 6-4 4-6 6-0,False,False
+20150119,2015,Australian Open,Grand Slam,Hard,Final,5,4,False,219,3:39,Novak Djokovic,Andy Murray,7-6(5) 6-7(4) 6-3 6-0,False,False
+20150524,2015,Roland Garros,Grand Slam,Clay,Semifinal,5,5,True,249,4:09,Novak Djokovic,Andy Murray,6-3 6-3 5-7 5-7 6-1,False,False
+20150524,2015,Roland Garros,Grand Slam,Clay,Final,5,4,False,192,3:12,Stan Wawrinka,Novak Djokovic,4-6 6-4 6-3 6-4,False,False
+20150831,2015,US Open,Grand Slam,Hard,Final,5,4,False,200,3:20,Novak Djokovic,Roger Federer,6-4 5-7 6-4 6-4,False,True
+20160118,2016,Australian Open,Grand Slam,Hard,Round of 128,5,5,True,281,4:41,Fernando Verdasco,Rafael Nadal,7-6(6) 4-6 3-6 7-6(4) 6-2,False,False
+20160118,2016,Australian Open,Grand Slam,Hard,Round of 16,5,5,True,272,4:32,Novak Djokovic,Gilles Simon,6-3 6-7(1) 6-4 4-6 6-3,False,False
+20160304,2016,Davis Cup WG R1: SRB vs KAZ,Davis Cup,Hard,Round Robin,5,5,True,297,4:57,Novak Djokovic,Mikhail Kukushkin,6-7(6) 7-6(3) 4-6 6-3 6-2,False,False
+20160509,2016,Rome Masters,Masters 1000,Clay,Semifinal,3,3,True,181,3:01,Novak Djokovic,Kei Nishikori,2-6 6-4 7-6(5),False,False
+20160523,2016,Roland Garros,Grand Slam,Clay,Round of 16,5,4,False,192,3:12,Novak Djokovic,Roberto Bautista Agut,3-6 6-4 6-1 7-5,False,False
+20160523,2016,Roland Garros,Grand Slam,Clay,Final,5,4,False,183,3:03,Novak Djokovic,Andy Murray,3-6 6-1 6-2 6-4,False,False
+20160627,2016,Wimbledon,Grand Slam,Grass,Quarterfinal,5,5,True,197,3:17,Roger Federer,Marin Cilic,6-7(4) 4-6 6-3 7-6(9) 6-3,False,False
+20160627,2016,Wimbledon,Grand Slam,Grass,Semifinal,5,5,True,204,3:24,Milos Raonic,Roger Federer,6-3 6-7(3) 4-6 7-5 6-3,False,False
+20160808,2016,Rio Olympics,ATP 250/500,Hard,Semifinal,3,3,True,188,3:08,Juan Martin del Potro,Rafael Nadal,5-7 6-4 7-6(5),False,False
+20160829,2016,US Open,Grand Slam,Hard,Round of 16,5,5,True,246,4:06,Lucas Pouille,Rafael Nadal,6-1 2-6 6-4 3-6 7-6(6),False,False
+20160829,2016,US Open,Grand Slam,Hard,Final,5,4,False,234,3:54,Stan Wawrinka,Novak Djokovic,6-7(1) 6-4 7-5 6-3,False,False
+20170116,2017,Australian Open,Grand Slam,Hard,Round of 64,5,5,True,288,4:48,Denis Istomin,Novak Djokovic,7-6(8) 5-7 2-6 7-6(5) 6-4,False,False
+20170116,2017,Australian Open,Grand Slam,Hard,Round of 32,5,5,True,245,4:05,Rafael Nadal,Alexander Zverev,4-6 6-3 6-7(5) 6-3 6-2,False,False
+20170116,2017,Australian Open,Grand Slam,Hard,Round of 16,5,5,True,203,3:23,Roger Federer,Kei Nishikori,6-7(4) 6-4 6-1 4-6 6-3,False,False
+20170116,2017,Australian Open,Grand Slam,Hard,Semifinal,5,5,True,184,3:04,Roger Federer,Stan Wawrinka,7-5 6-3 1-6 4-6 6-3,False,False
+20170116,2017,Australian Open,Grand Slam,Hard,Semifinal,5,5,True,296,4:56,Rafael Nadal,Grigor Dimitrov,6-3 5-7 7-6(5) 6-7(4) 6-4,False,False
+20170116,2017,Australian Open,Grand Slam,Hard,Final,5,5,True,217,3:37,Roger Federer,Rafael Nadal,6-4 3-6 6-1 3-6 6-3,False,True
+20170320,2017,Miami Masters,Masters 1000,Hard,Semifinal,3,3,True,190,3:10,Roger Federer,Nick Kyrgios,7-6(9) 6-7(9) 7-6(5),False,False
+20170529,2017,Roland Garros,Grand Slam,Clay,Round of 32,5,5,True,198,3:18,Novak Djokovic,Diego Schwartzman,5-7 6-3 3-6 6-1 6-1,False,False
+20170703,2017,Wimbledon,Grand Slam,Grass,Round of 16,5,5,True,288,4:48,Gilles Muller,Rafael Nadal,6-3 6-4 3-6 4-6 15-13,False,False
+20170828,2017,US Open,Grand Slam,Hard,Round of 64,5,5,True,188,3:08,Roger Federer,Mikhail Youzhny,6-1 6-7(3) 4-6 6-4 6-2,False,False
+20170828,2017,US Open,Grand Slam,Hard,Round of 32,5,4,False,195,3:15,Rafael Nadal,Leonardo Mayer,6-7(3) 6-3 6-1 6-4,False,False
+20180115,2018,Australian Open,Grand Slam,Hard,Round of 16,5,4,False,231,3:51,Rafael Nadal,Diego Schwartzman,6-3 6-7(4) 6-3 6-3,False,False
+20180115,2018,Australian Open,Grand Slam,Hard,Round of 16,5,3,False,201,3:21,Hyeon Chung,Novak Djokovic,7-6(4) 7-5 7-6(3),False,False
+20180115,2018,Australian Open,Grand Slam,Hard,Quarterfinal,5,5,True,227,3:47,Marin Cilic,Rafael Nadal,3-6 6-3 6-7(5) 6-2 2-0 RET,True,False
+20180115,2018,Australian Open,Grand Slam,Hard,Final,5,5,True,183,3:03,Roger Federer,Marin Cilic,6-2 6-7(5) 6-3 3-6 6-1,False,False
+20180528,2018,Roland Garros,Grand Slam,Clay,Round of 32,5,4,False,228,3:48,Novak Djokovic,Roberto Bautista Agut,6-4 6-7(6) 7-6(4) 6-2,False,False
+20180528,2018,Roland Garros,Grand Slam,Clay,Quarterfinal,5,4,False,222,3:42,Rafael Nadal,Diego Schwartzman,4-6 6-3 6-2 6-2,False,False
+20180528,2018,Roland Garros,Grand Slam,Clay,Quarterfinal,5,4,False,206,3:26,Marco Cecchinato,Novak Djokovic,6-3 7-6(4) 1-6 7-6(11),False,False
+20180702,2018,Wimbledon,Grand Slam,Grass,Quarterfinal,5,5,True,254,4:14,Kevin Anderson,Roger Federer,2-6 6-7(5) 7-5 6-4 13-11,False,False
+20180702,2018,Wimbledon,Grand Slam,Grass,Quarterfinal,5,5,True,288,4:48,Rafael Nadal,Juan Martin del Potro,7-5 6-7(7) 4-6 6-4 6-4,False,False
+20180702,2018,Wimbledon,Grand Slam,Grass,Semifinal,5,5,True,315,5:15,Novak Djokovic,Rafael Nadal,6-4 3-6 7-6(9) 3-6 10-8,False,True
+20180827,2018,US Open,Grand Slam,Hard,Round of 32,5,4,False,263,4:23,Rafael Nadal,Karen Khachanov,5-7 7-5 7-6(7) 7-6(3),False,False
+20180827,2018,US Open,Grand Slam,Hard,Round of 16,5,4,False,199,3:19,Rafael Nadal,Nikoloz Basilashvili,6-3 6-3 6-7(6) 6-4,False,False
+20180827,2018,US Open,Grand Slam,Hard,Round of 16,5,4,False,215,3:35,John Millman,Roger Federer,3-6 7-5 7-6(7) 7-6(3),False,False
+20180827,2018,US Open,Grand Slam,Hard,Quarterfinal,5,5,True,289,4:49,Rafael Nadal,Dominic Thiem,0-6 6-4 7-5 6-7(4) 7-6(5),False,False
+20180827,2018,US Open,Grand Slam,Hard,Final,5,3,False,196,3:16,Novak Djokovic,Juan Martin del Potro,6-3 7-6(4) 6-3,False,False
+20181029,2018,Paris Masters,Masters 1000,Hard,Semifinal,3,3,True,182,3:02,Novak Djokovic,Roger Federer,7-6(6) 5-7 7-6(3),False,True
+20190114,2019,Australian Open,Grand Slam,Hard,Round of 16,5,4,False,225,3:45,Stefanos Tsitsipas,Roger Federer,6-7(11) 7-6(3) 7-5 7-6(5),False,False
+20190114,2019,Australian Open,Grand Slam,Hard,Round of 16,5,4,False,195,3:15,Novak Djokovic,Daniil Medvedev,6-4 6-7(5) 6-2 6-3,False,False
+20190225,2019,Acapulco,ATP 250/500,Hard,Round of 16,3,3,True,183,3:03,Nick Kyrgios,Rafael Nadal,3-6 7-6(2) 7-6(6),False,False
+20190513,2019,Rome Masters,Masters 1000,Clay,Quarterfinal,3,3,True,181,3:01,Novak Djokovic,Juan Martin del Potro,4-6 7-6(6) 6-4,False,False
+20190527,2019,Roland Garros,Grand Slam,Clay,Quarterfinal,5,4,False,215,3:35,Roger Federer,Stan Wawrinka,7-6(4) 4-6 7-6(5) 6-4,False,False
+20190527,2019,Roland Garros,Grand Slam,Clay,Semifinal,5,5,True,253,4:13,Dominic Thiem,Novak Djokovic,6-2 3-6 7-5 5-7 7-5,False,False
+20190527,2019,Roland Garros,Grand Slam,Clay,Final,5,4,False,181,3:01,Rafael Nadal,Dominic Thiem,6-3 5-7 6-1 6-1,False,False
+20190701,2019,Wimbledon,Grand Slam,Grass,Round of 64,5,4,False,184,3:04,Rafael Nadal,Nick Kyrgios,6-3 3-6 7-6(5) 7-6(3),False,False
+20190701,2019,Wimbledon,Grand Slam,Grass,Semifinal,5,4,False,182,3:02,Roger Federer,Rafael Nadal,7-6(3) 1-6 6-3 6-4,False,True
+20190701,2019,Wimbledon,Grand Slam,Grass,Final,5,5,True,297,4:57,Novak Djokovic,Roger Federer,7-6(5) 1-6 7-6(4) 4-6 13-12(3),False,True
+20190826,2019,US Open,Grand Slam,Hard,Quarterfinal,5,5,True,192,3:12,Grigor Dimitrov,Roger Federer,3-6 6-4 3-6 6-4 6-2,False,False
+20190826,2019,US Open,Grand Slam,Hard,Final,5,5,True,290,4:50,Rafael Nadal,Daniil Medvedev,7-5 6-3 5-7 4-6 6-4,False,False
+20200120,2020,Australian Open,Grand Slam,Hard,Round of 32,5,5,True,243,4:03,Roger Federer,John Millman,4-6 7-6(2) 6-4 4-6 7-6(8),False,False
+20200120,2020,Australian Open,Grand Slam,Hard,Round of 16,5,4,False,218,3:38,Rafael Nadal,Nick Kyrgios,6-3 3-6 7-6(6) 7-6(4),False,False
+20200120,2020,Australian Open,Grand Slam,Hard,Quarterfinal,5,4,False,250,4:10,Dominic Thiem,Rafael Nadal,7-6(3) 7-6(4) 4-6 7-6(6),False,False
+20200120,2020,Australian Open,Grand Slam,Hard,Quarterfinal,5,5,True,211,3:31,Roger Federer,Tennys Sandgren,6-3 2-6 2-6 7-6(8) 6-3,False,False
+20200120,2020,Australian Open,Grand Slam,Hard,Final,5,5,True,239,3:59,Novak Djokovic,Dominic Thiem,6-4 4-6 2-6 6-3 6-4,False,False
+20200831,2020,Us Open,Grand Slam,Hard,Round of 64,5,4,False,193,3:13,Novak Djokovic,Kyle Edmund,6-7(5) 6-3 6-4 6-2,False,False
+20200928,2020,Roland Garros,Grand Slam,Clay,Quarterfinal,5,4,False,190,3:10,Novak Djokovic,Pablo Carreno Busta,4-6 6-2 6-3 6-4,False,False
+20200928,2020,Roland Garros,Grand Slam,Clay,Semifinal,5,5,True,234,3:54,Novak Djokovic,Stefanos Tsitsipas,6-3 6-2 5-7 4-6 6-1,False,False
+20200928,2020,Roland Garros,Grand Slam,Clay,Semifinal,5,3,False,189,3:09,Rafael Nadal,Diego Schwartzman,6-3 6-3 7-6(0),False,False
+20210208,2021,Australian Open,Grand Slam,Hard,Round of 64,5,4,False,210,3:30,Novak Djokovic,Frances Tiafoe,6-3 6-7(3) 7-6(2) 6-3,False,False
+20210208,2021,Australian Open,Grand Slam,Hard,Round of 32,5,5,True,205,3:25,Novak Djokovic,Taylor Fritz,7-6(1) 6-4 3-6 4-6 6-2,False,False
+20210208,2021,Australian Open,Grand Slam,Hard,Quarterfinal,5,4,False,210,3:30,Novak Djokovic,Alexander Zverev,6-7(6) 6-2 6-4 7-6(6),False,False
+20210208,2021,Australian Open,Grand Slam,Hard,Quarterfinal,5,5,True,245,4:05,Stefanos Tsitsipas,Rafael Nadal,3-6 2-6 7-6(4) 6-4 7-5,False,False
+20210419,2021,Barcelona,ATP 250/500,Clay,Final,3,3,True,218,3:38,Rafael Nadal,Stefanos Tsitsipas,6-4 6-7(6) 7-5,False,False
+20210419,2021,Belgrade,ATP 250/500,Clay,Semifinal,3,3,True,205,3:25,Aslan Karatsev,Novak Djokovic,7-5 4-6 6-4,False,False
+20210510,2021,Rome Masters,Masters 1000,Clay,Round of 16,3,3,True,207,3:27,Rafael Nadal,Denis Shapovalov,3-6 6-4 7-6(3),False,False
+20210510,2021,Rome Masters,Masters 1000,Clay,Quarterfinal,3,3,True,196,3:16,Novak Djokovic,Stefanos Tsitsipas,4-6 7-5 7-5,False,False
+20210531,2021,Roland Garros,Grand Slam,Clay,Round of 32,5,4,False,215,3:35,Roger Federer,Dominik Koepfer,7-6(5) 6-7(3) 7-6(4) 7-5,False,False
+20210531,2021,Roland Garros,Grand Slam,Clay,Round of 16,5,5,True,207,3:27,Novak Djokovic,Lorenzo Musetti,6-7(7) 6-7(2) 6-1 6-0 4-0 RET,True,False
+20210531,2021,Roland Garros,Grand Slam,Clay,Quarterfinal,5,4,False,208,3:28,Novak Djokovic,Matteo Berrettini,6-3 6-2 6-7(5) 7-5,False,False
+20210531,2021,Roland Garros,Grand Slam,Clay,Semifinal,5,4,False,251,4:11,Novak Djokovic,Rafael Nadal,3-6 6-3 7-6(4) 6-2,False,True
+20210531,2021,Roland Garros,Grand Slam,Clay,Final,5,5,True,251,4:11,Novak Djokovic,Stefanos Tsitsipas,6-7(6) 2-6 6-3 6-2 6-4,False,False
+20210628,2021,Wimbledon,Grand Slam,Grass,Final,5,4,False,204,3:24,Novak Djokovic,Matteo Berrettini,6-7(4) 6-4 6-4 6-3,False,False
+20210802,2021,Washington,ATP 250/500,Hard,Round of 32,3,3,True,184,3:04,Rafael Nadal,Jack Sock,6-2 4-6 7-6(1),False,False
+20210830,2021,Us Open,Grand Slam,Hard,Round of 32,5,4,False,212,3:32,Novak Djokovic,Kei Nishikori,6-7(4) 6-3 6-3 6-2,False,False
+20210830,2021,Us Open,Grand Slam,Hard,Quarterfinal,5,4,False,207,3:27,Novak Djokovic,Matteo Berrettini,5-7 6-2 6-2 6-3,False,False
+20210830,2021,Us Open,Grand Slam,Hard,Semifinal,5,5,True,214,3:34,Novak Djokovic,Alexander Zverev,4-6 6-2 6-4 4-6 6-2,False,False
+20220117,2022,Australian Open,Grand Slam,Hard,Quarterfinal,5,5,True,248,4:08,Rafael Nadal,Denis Shapovalov,6-3 6-4 4-6 3-6 6-3,False,False
+20220117,2022,Australian Open,Grand Slam,Hard,Final,5,5,True,324,5:24,Rafael Nadal,Daniil Medvedev,2-6 6-7(5) 6-4 6-4 7-5,False,False
+20220307,2022,Indian Wells Masters,Masters 1000,Hard,Semifinal,3,3,True,192,3:12,Rafael Nadal,Carlos Alcaraz,6-4 4-6 6-3,False,False
+20220418,2022,Belgrade ,ATP 250/500,Clay,Round of 16,3,3,True,201,3:21,Novak Djokovic,Laslo Djere,2-6 7-6(6) 7-6(4),False,False
+20220502,2022,Madrid Masters,Masters 1000,Clay,Semifinal,3,3,True,215,3:35,Carlos Alcaraz,Novak Djokovic,6-7(5) 7-5 7-6(5),False,False
+20220502,2022,Madrid Masters,Masters 1000,Clay,Round of 16,3,3,True,189,3:09,Rafael Nadal,David Goffin,6-3 5-7 7-6(9),False,False
+20220523,2022,Roland Garros,Grand Slam,Clay,Round of 16,5,5,True,263,4:23,Rafael Nadal,Felix Auger Aliassime,3-6 6-3 6-2 3-6 6-3,False,False
+20220523,2022,Roland Garros,Grand Slam,Clay,Quarterfinal,5,4,False,252,4:12,Rafael Nadal,Novak Djokovic,6-2 4-6 6-2 7-6(4),False,True
+20220523,2022,Roland Garros,Grand Slam,Clay,Semifinal,5,2,False,187,3:07,Rafael Nadal,Alexander Zverev,7-6(8) 6-6 RET,True,False
+20220627,2022,Wimbledon,Grand Slam,Grass,Round of 128,5,4,False,213,3:33,Rafael Nadal,Francisco Cerundolo,6-4 6-3 3-6 6-4,False,False
+20220627,2022,Wimbledon,Grand Slam,Grass,Round of 64,5,4,False,182,3:02,Rafael Nadal,Ricardas Berankis,6-4 6-4 4-6 6-3,False,False
+20220627,2022,Wimbledon,Grand Slam,Grass,Quarterfinal,5,5,True,215,3:35,Novak Djokovic,Jannik Sinner,5-7 2-6 6-3 6-2 6-2,False,False
+20220627,2022,Wimbledon,Grand Slam,Grass,Quarterfinal,5,5,True,261,4:21,Rafael Nadal,Taylor Fritz,3-6 7-5 3-6 7-5 7-6(4),False,False
+20220627,2022,Wimbledon,Grand Slam,Grass,Final,5,4,False,181,3:01,Novak Djokovic,Nick Kyrgios,4-6 6-3 6-4 7-6(3),False,False
+20220829,2022,Us Open,Grand Slam,Hard,Round of 128,5,4,False,188,3:08,Rafael Nadal,Rinky Hijikata,4-6 6-2 6-3 6-3,False,False
+20220829,2022,Us Open,Grand Slam,Hard,Round of 16,5,4,False,214,3:34,Frances Tiafoe,Rafael Nadal,6-4 4-6 6-4 6-3,False,False
+20221114,2022,Tour Finals,Tour Finals,Hard,Round Robin,3,3,True,191,3:11,Novak Djokovic,Daniil Medvedev,6-3 6-7(5) 7-6(2),False,False
+20230102,2023,Adelaide 1,ATP 250/500,Hard,Final,3,3,True,189,3:09,Novak Djokovic,Sebastian Korda,6-7(8) 7-6(3) 6-4,False,False
+20230116,2023,Australian Open,Grand Slam,Hard,Round of 128,5,4,False,221,3:41,Rafael Nadal,Jack Draper,7-5 2-6 6-4 6-1,False,False
+20230116,2023,Australian Open,Grand Slam,Hard,Round of 64,5,4,False,184,3:04,Novak Djokovic,Enzo Couacaud,6-1 6-7(5) 6-2 6-0,False,False
+20230116,2023,Australian Open,Grand Slam,Hard,Round of 32,5,3,False,187,3:07,Novak Djokovic,Grigor Dimitrov,7-6(7) 6-3 6-4,False,False
+20230529,2023,Roland Garros,Grand Slam,Clay,Round of 32,5,3,False,216,3:36,Novak Djokovic,Alejandro Davidovich Fokina,7-6(4) 7-6(5) 6-2,False,False
+20230529,2023,Roland Garros,Grand Slam,Clay,Quarterfinal,5,4,False,219,3:39,Novak Djokovic,Karen Khachanov,4-6 7-6(0) 6-2 6-4,False,False
+20230529,2023,Roland Garros,Grand Slam,Clay,Semifinal,5,4,False,204,3:24,Novak Djokovic,Carlos Alcaraz,6-3 5-7 6-1 6-1,False,False
+20230529,2023,Roland Garros,Grand Slam,Clay,Final,5,3,False,194,3:14,Novak Djokovic,Casper Ruud,7-6(1) 6-3 7-5,False,False
+20230703,2023,Wimbledon,Grand Slam,Grass,Round of 16,5,4,False,187,3:07,Novak Djokovic,Hubert Hurkacz,7-6(6) 7-6(6) 5-7 6-4,False,False
+20230703,2023,Wimbledon,Grand Slam,Grass,Final,5,5,True,283,4:43,Carlos Alcaraz,Novak Djokovic,1-6 7-6(6) 6-1 3-6 6-4,False,False
+20230814,2023,Cincinnati Masters,Masters 1000,Hard,Final,3,3,True,229,3:49,Novak Djokovic,Carlos Alcaraz,5-7 7-6(7) 7-6(4),False,False
+20230828,2023,Us Open,Grand Slam,Hard,Round of 32,5,5,True,225,3:45,Novak Djokovic,Laslo Djere,4-6 4-6 6-1 6-1 6-3,False,False
+20230828,2023,Us Open,Grand Slam,Hard,Final,5,3,False,197,3:17,Novak Djokovic,Daniil Medvedev,6-3 7-6(5) 6-3,False,False
+20231030,2023,Paris Masters,Masters 1000,Hard,Semifinal,3,3,True,181,3:01,Novak Djokovic,Andrey Rublev,5-7 7-6(3) 7-5,False,False
+20231113,2023,Tour Finals,ATP 250/500,Hard,Round Robin,3,3,True,189,3:09,Jannik Sinner,Novak Djokovic,7-5 6-7(5) 7-6(2),False,False
+20231113,2023,Tour Finals,ATP 250/500,Hard,Round Robin,3,3,True,184,3:04,Novak Djokovic,Holger Rune,7-6(4) 6-7(1) 6-3,False,False
+20240101,2024,Brisbane,ATP 250/500,Hard,Quarterfinal,3,3,True,206,3:26,Jordan Thompson,Rafael Nadal,5-7 7-6(6) 6-3,False,False
+20240115,2024,Australian Open,Grand Slam,Hard,Round of 128,5,4,False,241,4:01,Novak Djokovic,Dino Prizmic,6-2 6-7(5) 6-3 6-4,False,False
+20240115,2024,Australian Open,Grand Slam,Hard,Round of 64,5,4,False,191,3:11,Novak Djokovic,Alexei Popyrin,6-3 4-6 7-6(4) 6-3,False,False
+20240115,2024,Australian Open,Grand Slam,Hard,Quarterfinal,5,4,False,225,3:45,Novak Djokovic,Taylor Fritz,7-6(3) 4-6 6-2 6-3,False,False
+20240115,2024,Australian Open,Grand Slam,Hard,Semifinal,5,4,False,202,3:22,Jannik Sinner,Novak Djokovic,6-1 6-2 6-7(6) 6-3,False,False
+20240422,2024,Madrid Masters,Masters 1000,Clay,Round of 32,3,3,True,184,3:04,Rafael Nadal,Pedro Cachin,6-1 6-7(5) 6-3,False,False
+20240701,2024,Wimbledon,Grand Slam,Grass,Round of 32,5,4,False,185,3:05,Novak Djokovic,Alexei Popyrin,4-6 6-3 6-4 7-6(3),False,False
+20240715,2024,Bastad,ATP 250/500,Clay,Quarterfinal,3,3,True,239,3:59,Rafael Nadal,Mariano Navone,6-7(2) 7-5 7-5,False,False
+20240826,2024,Us Open,Grand Slam,Hard,Round of 32,5,4,False,199,3:19,Alexei Popyrin,Novak Djokovic,6-4 6-4 2-6 6-4,False,False
+20250113,2025,Australian Open,Grand Slam,Hard,Quarterfinal,5,4,False,217,3:37,Novak Djokovic,Carlos Alcaraz,4-6 6-4 6-3 6-4,False,False
+20250518,2025,Geneva,ATP 250/500,Clay,Final,3,3,True,185,3:05,Novak Djokovic,Hubert Hurkacz,5-7 7-6(2) 7-6(2),False,False
+20250630,2025,Wimbledon,Grand Slam,Grass,Round of 128,5,4,False,199,3:19,Novak Djokovic,Alexandre Muller,6-1 6-7(7) 6-2 6-2,False,False
+20250630,2025,Wimbledon,Grand Slam,Grass,Round of 16,5,4,False,199,3:19,Novak Djokovic,Alex De Minaur,1-6 6-4 6-4 6-4,False,False
+20250630,2025,Wimbledon,Grand Slam,Grass,Quarterfinal,5,4,False,191,3:11,Novak Djokovic,Flavio Cobolli,6-7(6) 6-2 7-5 6-4,False,False
+20250825,2025,Us Open,Grand Slam,Hard,Quarterfinal,5,4,False,204,3:24,Novak Djokovic,Taylor Fritz,6-3 7-5 3-6 6-4,False,False
+20260119,2026,Australian Open,Grand Slam,Hard,Semifinal,5,5,True,249,4:09,Novak Djokovic,Jannik Sinner,3-6 6-3 4-6 6-4 6-4,False,False
+20260119,2026,Australian Open,Grand Slam,Hard,Final,5,4,False,182,3:02,Carlos Alcaraz,Novak Djokovic,2-6 6-2 6-3 7-5,False,False
