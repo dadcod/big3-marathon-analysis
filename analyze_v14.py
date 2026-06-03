@@ -16,6 +16,7 @@ import os
 import analyze as v1
 import analyze_v11 as v11
 import analyze_v12 as v12
+import analyze_v13 as v13
 
 
 def build():
@@ -37,8 +38,9 @@ def build():
 
 
 def main():
-    print("Combining v11 (match length) + v12 (rallies, pace)...")
+    print("Combining v11 (match length) + v12 (rallies, pace) + v13 (Grand Slam strata)...")
     combined, years = build()
+    strat = v13.build()   # {stratum: {year: {...}}} for all / slam / slam_biz
 
     print(f"\n{'yr':>4} {'avg':>4} {'Bo3':>4} {'Bo5':>4} {'min/gm':>6} {'sec/pt':>6} {'rally':>5} {'unf%':>5}")
     for y in years:
@@ -65,7 +67,7 @@ def main():
         with open(os.path.join(v1.HERE, "v14_data.json"), "w") as f:
             json.dump({str(y): combined[y] for y in years}, f, indent=2, default=str)
         return
-    html = render_html_v14(combined, years)
+    html = render_html_v14(combined, years, strat)
     out = os.path.join(v1.HERE, "match-length.html")
     with open(out, "w", encoding="utf-8") as f:
         f.write(html)

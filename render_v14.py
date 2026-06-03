@@ -4,7 +4,7 @@ getting longer, and why? Merges v11 (length) + v12 (rallies, pace). Chart.js CDN
 import json
 
 
-def render_html_v14(c, years):
+def render_html_v14(c, years, strat):
     base = years[0]
 
     def col(k):
@@ -14,12 +14,22 @@ def render_html_v14(c, years):
         b = c[base][k]
         return [round(100 * c[y][k] / b, 1) if c[y].get(k) and b else None for y in years]
 
+    sy = sorted(strat["all"])
+
+    def sser(stratum, k):
+        return [strat[stratum].get(y, {}).get(k) for y in sy]
+
     charts = {
         "years": years, "base": base,
         "avg": col("avg"), "bo3": col("avg_bo3"), "bo5": col("avg_bo5"),
         "mpg": col("mpg"), "sec": col("sec_per_point"), "rally": col("avg_rally"),
         "winner": col("winner_pct"), "forced": col("forced_pct"), "unforced": col("unforced_pct"),
         "idxLen": idx("avg"), "idxSec": idx("sec_per_point"), "idxRally": idx("avg_rally"),
+        # v13 Grand Slam strata (2003-2025)
+        "sYears": sy,
+        "ralAll": sser("all", "avg_rally"), "ralSlam": sser("slam", "avg_rally"),
+        "unfAll": sser("all", "unforced_pct"), "unfSlam": sser("slam", "unforced_pct"),
+        "unfSlamBiz": sser("slam_biz", "unforced_pct"),
     }
     data_json = json.dumps({"charts": charts}, ensure_ascii=False)
 
@@ -29,10 +39,35 @@ def render_html_v14(c, years):
     html = html.replace("__DATA__", data_json)
     html = html.replace("__KPI__", _kpi(a, b, y0))
     html = html.replace("__TABLE__", _table(c, years))
-    html = html.replace("__CONCLUSIONS__", _conclusions(a, b, y0, y1))
+    html = html.replace("__STRATTABLE__", _strat_table(strat))
+    html = html.replace("__CONCLUSIONS__", _conclusions(a, b, y0, y1, strat))
     html = html.replace("__BASEYR__", str(base))
     html = html.replace("__Y0__", str(y0)).replace("__Y1__", str(y1))
     return html
+
+
+def _strat_ends(stratum):
+    yrs = sorted(stratum)
+    return stratum[yrs[0]], stratum[yrs[-1]], yrs[0], yrs[-1]
+
+
+def _strat_table(strat):
+    labels = [("all", "All charted"), ("slam", "Grand Slams"), ("slam_biz", "Grand Slams QF+")]
+    head = ("<tr><th>Sample (held constant)</th><th>Rally length</th>"
+            "<th>Unforced-error %</th><th>(Winners+Forced) ÷ Unforced</th></tr>")
+    body = ""
+    for key, lab in labels:
+        a, b, y0, y1 = _strat_ends(strat[key])
+        body += (f"<tr><th>{lab}</th>"
+                 f"<td>{a['avg_rally']} → {b['avg_rally']}</td>"
+                 f"<td>{a['unforced_pct']}% → <b>{b['unforced_pct']}%</b></td>"
+                 f"<td>{a['wf_ue']} → <b>{b['wf_ue']}</b></td></tr>")
+    y0 = _strat_ends(strat["all"])[2]
+    y1 = _strat_ends(strat["all"])[3]
+    return (f"<table class='st'>{head}{body}</table>"
+            f"<div class='mut' style='margin-top:6px'>Change {y0}→{y1}. The rally-quality trend "
+            f"<b>survives — and steepens</b> as the sample is restricted to a constant elite level, so it is not an "
+            f"artefact of which matches get charted.</div>")
 
 
 def _kpi(a, b, y0):
@@ -61,8 +96,9 @@ def _table(c, years):
     return f"<table class='dt'>{head}{body}</table>"
 
 
-def _conclusions(a, b, y0, y1):
+def _conclusions(a, b, y0, y1, strat):
     dsec = round(b["sec_per_point"] - a["sec_per_point"], 1)
+    sb_a, sb_b, sy0, sy1 = _strat_ends(strat["slam_biz"])
     items = []
     items.append(
         f"<b>Yes — ATP matches have gotten meaningfully longer.</b> The tour-wide average rose from "
@@ -86,11 +122,14 @@ def _conclusions(a, b, y0, y1):
 
     items.append(
         f"<b>And the points end in errors a little more often.</b> The share decided by an unforced error rose "
-        f"{a['unforced_pct']}%→{b['unforced_pct']}%, and clean winners became relatively scarcer. A control check "
-        f"holding tournament level fixed (Grand Slams, and Slam quarterfinals onward) <i>confirmed</i> this rather "
-        f"than explaining it away — so it isn't just a quirk of which matches get charted. It's the signature of the "
-        f"slower, more defensive modern game: on slower courts against better movers, clean winners are harder to "
-        f"hit, so more points end when the pressured player finally misses.")
+        f"{a['unforced_pct']}%→{b['unforced_pct']}%, and clean winners became relatively scarcer. Crucially, this "
+        f"isn't a quirk of which matches get charted: holding tournament level constant makes it <i>stronger</i>. "
+        f"Within <b>Grand Slam quarterfinals onward</b> — the cleanest like-for-like sample — the unforced-error "
+        f"share climbed <b>{sb_a['unforced_pct']}%→{sb_b['unforced_pct']}%</b> and the ratio of good-shot endings "
+        f"(winners + forced errors) to unforced errors fell from <b>{sb_a['wf_ue']} to {sb_b['wf_ue']}</b> "
+        f"({sy0}→{sy1}; see the panel above). It's the signature of the slower, more defensive modern game: on "
+        f"slower courts against better movers, clean winners are harder to hit, so more points end when the "
+        f"pressured player finally misses.")
 
     items.append(
         f"<b>Bottom line.</b> Tennis matches are longer and more attritional than they were twenty years ago — but "
@@ -148,6 +187,12 @@ _TEMPLATE = r"""<!DOCTYPE html>
   table.dt td{padding:6px 9px;border-bottom:1px solid var(--line);color:var(--soft);text-align:right}
   table.dt td:first-child{text-align:left;color:var(--ink)}
   table.dt tr:hover td{background:var(--panel)}
+  table.st{width:100%;border-collapse:collapse;font-size:13.5px}
+  table.st th,table.st td{border:1px solid var(--line);padding:8px 11px;text-align:left}
+  table.st th{background:var(--panel2);color:var(--soft);font-weight:600}
+  table.st td{background:var(--panel);color:var(--ink)}
+  table.st b{color:#fb7185}
+  .mut{color:var(--mut);font-size:12px}
   footer{color:var(--mut);font-size:12px;text-align:center;padding:26px 20px 50px;border-top:1px solid var(--line);max-width:920px;margin:0 auto}
   footer code{color:var(--soft)}
   @media(max-width:860px){.kpis{grid-template-columns:1fr 1fr 1fr}.grid2{grid-template-columns:1fr}}
@@ -184,11 +229,12 @@ _TEMPLATE = r"""<!DOCTYPE html>
   </section>
 
   <section>
-    <h2>3 · The rallies themselves</h2>
+    <h2>3 · The rallies themselves — and a Grand Slam control</h2>
     <div class="grid2">
-      <div class="chart-box"><h4>Average rally length (shots per point)</h4><p class="cap">Match Charting Project. Flat-to-slightly-down across two decades — brief 2011 peak aside.</p><div class="chart-wrap"><canvas id="cRally"></canvas></div></div>
-      <div class="chart-box"><h4>How points end (% — rally quality)</h4><p class="cap">Winners &amp; forced errors vs. unforced errors. Errors creep up; a level-controlled check confirms it's real, not a sampling quirk.</p><div class="chart-wrap"><canvas id="cQual"></canvas></div></div>
+      <div class="chart-box"><h4>Average rally length (shots per point)</h4><p class="cap">Flat for all charted matches <i>and</i> for Grand Slams alike — tightening the sample doesn't create longer rallies.</p><div class="chart-wrap"><canvas id="cRally"></canvas></div></div>
+      <div class="chart-box"><h4>Points ending in an unforced error (%)</h4><p class="cap">The rally-quality signal, by tournament level. It rises in every stratum — and more steeply in the controlled, elite samples — so it's not a sampling artefact.</p><div class="chart-wrap"><canvas id="cUnf"></canvas></div></div>
     </div>
+    <div style="margin-top:14px">__STRATTABLE__</div>
   </section>
 
   <section>
@@ -228,18 +274,20 @@ new Chart(cIdx,{type:'line',data:{labels:C.years,datasets:[
     tooltip:{callbacks:{label:c=>c.dataset.label+': '+c.raw+' (index)'}}},
     scales:{y:{title:{display:true,text:'index ('+C.base+'=100)'}}}}});
 
-new Chart(cRally,{type:'line',data:{labels:C.years,datasets:[
-  {label:'Shots per point',data:C.rally,borderColor:'#94a3b8',backgroundColor:'#94a3b8',borderWidth:3,tension:.3,pointRadius:2}]},
-  options:{plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>c.raw+' shots/point'}}},
+new Chart(cRally,{type:'line',data:{labels:C.sYears,datasets:[
+  {label:'All charted',data:C.ralAll,borderColor:'#94a3b8',backgroundColor:'#94a3b8',borderWidth:3,tension:.3,pointRadius:2},
+  {label:'Grand Slams',data:C.ralSlam,borderColor:'#38bdf8',backgroundColor:'#38bdf8',borderWidth:2,tension:.3,pointRadius:2}]},
+  options:{interaction:{mode:'index',intersect:false},plugins:{legend:{position:'top'},
+    tooltip:{callbacks:{label:c=>c.dataset.label+': '+c.raw+' shots/point'}}},
     scales:{y:{beginAtZero:false,title:{display:true,text:'avg shots per point'}}}}});
 
-new Chart(cQual,{type:'line',data:{labels:C.years,datasets:[
-  {label:'Winners',data:C.winner,borderColor:'#38bdf8',backgroundColor:'#38bdf8',borderWidth:2,tension:.3,pointRadius:2},
-  {label:'Forced errors',data:C.forced,borderColor:'#a78bfa',backgroundColor:'#a78bfa',borderWidth:2,tension:.3,pointRadius:2},
-  {label:'Unforced errors',data:C.unforced,borderColor:'#fb7185',backgroundColor:'#fb7185',borderWidth:2,tension:.3,pointRadius:2}]},
+new Chart(cUnf,{type:'line',data:{labels:C.sYears,datasets:[
+  {label:'All charted',data:C.unfAll,borderColor:'#94a3b8',backgroundColor:'#94a3b8',borderWidth:2.5,tension:.3,pointRadius:2},
+  {label:'Grand Slams',data:C.unfSlam,borderColor:'#38bdf8',backgroundColor:'#38bdf8',borderWidth:2.5,tension:.3,pointRadius:2},
+  {label:'Grand Slams QF+',data:C.unfSlamBiz,borderColor:'#f59e0b',backgroundColor:'#f59e0b',borderWidth:2,borderDash:[5,3],tension:.3,pointRadius:2}]},
   options:{interaction:{mode:'index',intersect:false},plugins:{legend:{position:'top'},
-    tooltip:{callbacks:{label:c=>c.dataset.label+': '+c.raw+'% of points'}}},
-    scales:{y:{beginAtZero:false,title:{display:true,text:'% of points'}}}}});
+    tooltip:{callbacks:{label:c=>c.dataset.label+': '+c.raw+'% UE'}}},
+    scales:{y:{beginAtZero:false,title:{display:true,text:'% of points ending in UE'}}}}});
 </script>
 </body></html>
 """
