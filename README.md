@@ -8,6 +8,7 @@ and Novak Djokovic — and what those marathons reveal about their careers.
 - **[v1 — Overview](https://dadcod.github.io/big3-marathon-analysis/)** · every 3h+ match, win%, surfaces, head-to-head, the full match list
 - **[v2 — Why the gap?](https://dadcod.github.io/big3-marathon-analysis/index_v2.html)** · pace (seconds per point), opponent Elo, competitiveness
 - **[v3 — Anatomy of a point](https://dadcod.github.io/big3-marathon-analysis/index_v3.html)** · aces, rally length (number of shots), winners vs. errors
+- **[Are matches getting longer?](https://dadcod.github.io/big3-marathon-analysis/match-length.html)** · tour-wide ATP match length 2003–now — longer matches, but from slower play *between* points, not longer rallies
 
 ## The story in one line
 
